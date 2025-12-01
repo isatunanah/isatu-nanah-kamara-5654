@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Football Agency Sierra Leone</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">Football Agency SL</div>
+            <ul class="nav-links">
+                <li><a href="Index.html" class="nav-link">Home</a></li>
+                <li><a href="Players.html" class="nav-link">Players</a></li>
+                <li><a href="Matches.html" class="nav-link">Matches</a></li>
+                <li><a href="About.html" class="nav-link">About</a></li>
+                <li><a href="Contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <h1>Contact Us</h1>
+            <p>Have questions or want to work with us? Reach out—our team is ready to help.</p>
+        </section>
+
+        <section class="contact-section">
+            <div class="container contact-container">
+                <div class="contact-card contact-info">
+                    <h3>Get in touch</h3>
+                    <p>We'd love to hear from you. Use the form to send a message or reach us via the details below.</p>
+
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> info@fasl.example</p>
+                        <p><strong>Phone:</strong> +232 123 4567</p>
+                        <p><strong>Office:</strong> 12 Siaka Stevens Street, Freetown, Sierra Leone</p>
+                    </div>
+
+                    <div class="contact-hours">
+                        <p><strong>Office Hours:</strong></p>
+                        <p>Mon - Fri: 09:00 — 17:00</p>
+                        <p>Sat: 10:00 — 14:00</p>
+                        <p>Sun: Closed</p>
+                    </div>
+                </div>
+
+                <div class="contact-card contact-form">
+                    <h3>Send us a message</h3>
+                    <form id="contactForm">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+
+                    <div id="formStatus" class="form-status" style="display:none; margin-top:12px;"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Football Agency Sierra Leone is dedicated to developing and promoting top talent in West African football.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="Players.html">Players</a></li>
+                    <li><a href="Matches.html">Matches</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Football Agency Sierra Leone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple client-side form handler (no backend)
+        const form = document.getElementById('contactForm');
+        const formStatus = document.getElementById('formStatus');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            // show a success message (replace this with AJAX to send to a server)
+            formStatus.style.display = 'block';
+            formStatus.textContent = 'Thanks! Your message has been sent (simulated).';
+            formStatus.style.color = '#0b4a6f';
+            form.reset();
+        });
+    </script>
+</body>
+</html>

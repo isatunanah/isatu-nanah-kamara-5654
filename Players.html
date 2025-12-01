@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Players - Football Agency Sierra Leone</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">Football Agency SL</div>
+            <ul class="nav-links">
+                <li><a href="Index.html" class="nav-link">Home</a></li>
+                <li><a href="Players.html" class="nav-link active">Players</a></li>
+                <li><a href="Matches.html" class="nav-link">Matches</a></li>
+                <li><a href="About.html" class="nav-link">About</a></li>
+                <li><a href="Contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Title -->
+        <section class="page-hero">
+            <h1>Our Players</h1>
+            <p>Discover the talented athletes representing Football Agency Sierra Leone</p>
+        </section>
+
+        <!-- Search Section -->
+        <section class="players-section">
+            <div class="container">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-bar" 
+                        placeholder="Search by name, position, or role..."
+                        autocomplete="off"
+                    >
+                    <span class="search-icon">🔍</span>
+                </div>
+
+                <!-- Players Grid -->
+                <div class="players-grid" id="playersGrid">
+                    <!-- Player Card 1 -->
+                    <div class="player-card" data-name="Ahmed Hassan" data-position="Striker" data-role="Forward">
+                        <div class="player-image">
+                            <img src="Images/WhatsApp Image 2025-11-25 at 03.07.18_813250b7.jpg" alt="Ahmed Hassan">
+                        </div>
+                        <div class="player-info">
+                            <h3 class="player-name">Ahmed Hassan</h3>
+                            <div class="player-details">
+                                <span class="detail-item">
+                                    <strong>Age:</strong> 24
+                                </span>
+                                <span class="detail-item">
+                                    <strong>Position:</strong> Striker
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Player Card 2 -->
+                    <div class="player-card" data-name="Mohamed Jalloh" data-position="Midfielder" data-role="Midfielder">
+                        <div class="player-image">
+                            <img src="Images/WhatsApp Image 2025-11-25 at 03.07.18_91cf372f.jpg" alt="Mohamed Jalloh">
+                        </div>
+                        <div class="player-info">
+                            <h3 class="player-name">Mohamed Jalloh</h3>
+                            <div class="player-details">
+                                <span class="detail-item">
+                                    <strong>Age:</strong> 22
+                                </span>
+                                <span class="detail-item">
+                                    <strong>Position:</strong> Midfielder
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Player Card 3 -->
+                    <div class="player-card" data-name="Ibrahim Sesay" data-position="Defender" data-role="Centre Back">
+                        <div class="player-image">
+                            <img src="Images/WhatsApp Image 2025-11-25 at 03.07.19_2dfc1099.jpg" alt="Ibrahim Sesay">
+                        </div>
+                        <div class="player-info">
+                            <h3 class="player-name">Ibrahim Sesay</h3>
+                            <div class="player-details">
+                                <span class="detail-item">
+                                    <strong>Age:</strong> 26
+                                </span>
+                                <span class="detail-item">
+                                    <strong>Position:</strong> Defender
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Player Card 4 -->
+                    <div class="player-card" data-name="Alie Bangura" data-position="Goalkeeper" data-role="Goalkeeper">
+                        <div class="player-image">
+                            <img src="Images/WhatsApp Image 2025-11-25 at 03.07.19_754fa2fa.jpg" alt="Alie Bangura">
+                        </div>
+                        <div class="player-info">
+                            <h3 class="player-name">Alie Bangura</h3>
+                            <div class="player-details">
+                                <span class="detail-item">
+                                    <strong>Age:</strong> 28
+                                </span>
+                                <span class="detail-item">
+                                    <strong>Position:</strong> Goalkeeper
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Player Card 5 -->
+                    <div class="player-card" data-name="Lansana Koroma" data-position="Winger" data-role="Attacker">
+                        <div class="player-image">
+                            <img src="Images/WhatsApp Image 2025-11-25 at 03.07.19_e82f56a6.jpg" alt="Lansana Koroma">
+                        </div>
+                        <div class="player-info">
+                            <h3 class="player-name">Lansana Koroma</h3>
+                            <div class="player-details">
+                                <span class="detail-item">
+                                    <strong>Age:</strong> 21
+                                </span>
+                                <span class="detail-item">
+                                    <strong>Position:</strong> Winger
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Player Card 6 -->
+                    <div class="player-card" data-name="Victor Stevens" data-position="Left Back" data-role="Defender">
+                        <div class="player-image">
+                            <img src="Images/WhatsApp Image 2025-11-25 at 03.07.18_813250b7.jpg" alt="Victor Stevens">
+                        </div>
+                        <div class="player-info">
+                            <h3 class="player-name">Victor Stevens</h3>
+                            <div class="player-details">
+                                <span class="detail-item">
+                                    <strong>Age:</strong> 25
+                                </span>
+                                <span class="detail-item">
+                                    <strong>Position:</strong> Left Back
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- No Results Message -->
+                <div id="noResults" class="no-results" style="display: none;">
+                    <p>No players found matching your search.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Football Agency Sierra Leone is dedicated to developing and promoting top talent in West African football.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="Players.html">Players</a></li>
+                    <li><a href="Matches.html">Matches</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Football Agency Sierra Leone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const playerCards = document.querySelectorAll('.player-card');
+        const playersGrid = document.getElementById('playersGrid');
+        const noResults = document.getElementById('noResults');
+
+        searchInput.addEventListener('keyup', function() {
+            const searchTerm = this.value.toLowerCase().trim();
+            let visibleCount = 0;
+
+            playerCards.forEach(card => {
+                const name = card.dataset.name.toLowerCase();
+                const position = card.dataset.position.toLowerCase();
+                const role = card.dataset.role.toLowerCase();
+
+                if (name.includes(searchTerm) || position.includes(searchTerm) || role.includes(searchTerm)) {
+                    card.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Show/hide no results message
+            if (visibleCount === 0 && searchTerm !== '') {
+                noResults.style.display = 'block';
+            } else {
+                noResults.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
